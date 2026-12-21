@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HIV PEP 72-Hour Timer and PrEP Reminder Planner (Dubai)</title>
+<meta name="description" content="Free, private tool: check how many hours are left to start HIV PEP after an exposure, and build a PrEP pill and test reminder calendar. Works offline. Medically reviewed.">
+<meta name="theme-color" content="#630f9b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"HIV PEP 72-Hour Timer and PrEP Reminder Planner","applicationCategory":"HealthApplication","operatingSystem":"Any (web, installable, offline)","isAccessibleForFree":true,"url":"https://w3torch1.github.io/pep-prep-tools-dubai/","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"}},
+{"@type":"MedicalWebPage","name":"HIV PEP and PrEP timing tools","lastReviewed":"2026-12-21","reviewedBy":{"@type":"Physician","name":"Dr. Kashif Nabi","url":"https://stdtest.clinic/doctor-kashif-nabi/"},"about":[{"@type":"MedicalTherapy","name":"HIV post-exposure prophylaxis (PEP)"},{"@type":"MedicalTherapy","name":"HIV pre-exposure prophylaxis (PrEP)"}],"citation":["https://www.cdc.gov/hiv/hcp/prep-and-pep/","https://www.who.int/news-room/fact-sheets/detail/hiv-aids"]}
+]}
+</script>
+<style>
+:root{--p:#630f9b;--g:#1f9d55;--a:#b54708;--r:#b42318;--bg:#faf7fd;--t:#1d1b22;--c:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16131b;--t:#eee8f5;--c:#221d2a}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--t);background:var(--bg)}
+header{background:var(--p);color:#fff;padding:28px 20px}header h1{margin:0 0 6px;font-size:1.6rem}header p{margin:0;opacity:.92}
+main{max-width:860px;margin:0 auto;padding:22px 20px}
+.card{background:var(--c);border-radius:14px;padding:20px;margin:0 0 20px;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+h2{color:var(--p);font-size:1.25rem;margin-top:0}@media (prefers-color-scheme:dark){h2{color:#c99bf0}a{color:#c99bf0}}
+label{font-weight:600;display:block;margin-top:8px}input,select{font:inherit;padding:8px;border:1px solid #bbb;border-radius:8px;margin:4px 0 10px;background:var(--c);color:var(--t)}
+button,.btn{font:inherit;font-weight:600;border:0;border-radius:10px;padding:10px 16px;background:var(--p);color:#fff;cursor:pointer;text-decoration:none;display:inline-block;margin:4px 6px 4px 0}
+.btn.wa{background:#1f9d55}
+.big{font-size:2.2rem;font-weight:700;margin:6px 0}
+.ok{color:var(--g)}.warn{color:var(--a)}.late{color:var(--r)}
+.bar{height:12px;background:#eee;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--g)}
+small,.muted{color:#777}
+footer{max-width:860px;margin:0 auto;padding:6px 20px 40px;font-size:.9rem;color:#777}
+</style>
+</head>
+<body>
+<header><h1>HIV PEP 72-hour timer and PrEP planner</h1><p>Private: nothing you enter leaves your phone. Works offline once opened.</p></header>
+<main>
+<section class="card" id="pep">
+<h2>1. PEP: how much time is left?</h2>
+<p>PEP (post-exposure prophylaxis) is a 28-day course of HIV medicines. It must start within 72 hours of a possible exposure, and it works best the sooner it starts.</p>
+<label for="ex">When did the possible exposure happen?</label>
+<input type="datetime-local" id="ex">
+<div id="pepout" aria-live="polite"></div>
+</section>
+
+<section class="card" id="prep">
+<h2>2. PrEP: build your reminder calendar</h2>
+<p>PrEP (pre-exposure prophylaxis) is a medicine taken before possible exposure to lower the chance of getting HIV. Daily PrEP needs a pill every day and an HIV test about every 3 months.</p>
+<label for="ps">PrEP start date</label><input type="date" id="ps">
+<label for="pt">Daily pill time</label><input type="time" id="pt" value="21:00">
+<button id="ics">Download calendar reminders (.ics)</button>
+<div id="prepout" aria-live="polite"></div>
+<p><small>The calendar file adds a daily pill reminder and four follow-up test reminders (every 3 months). It opens in Apple, Google and Outlook calendars. Event-based PrEP (2-1-1) suits only some people: ask your doctor.</small></p>
+</section>
+
+<section class="card">
+<h2>3. Get PEP or PrEP at home in Dubai</h2>
+<p>A DHA-licensed doctor can assess you at home, in a hotel or at the clinic, and start PEP the same day if it is right for you. PrEP needs a negative HIV test and kidney check before starting.</p>
+<a class="btn wa" id="wa" href="https://wa.me/971502586373?text=Hi%2C%20I%20need%20advice%20about%20PEP%20or%20PrEP%20in%20Dubai" rel="noopener">WhatsApp the clinic</a>
+<p>Read more: <a href="https://stdtest.clinic/hiv-pep-dubai/">HIV PEP in Dubai</a> · <a href="https://stdtest.clinic/prep-dubai/">PrEP in Dubai</a></p>
+</section>
+
+<section class="card">
+<h2>Common questions</h2>
+<p><b>Can PEP be started after 72 hours?</b> No. After 72 hours PEP is not recommended. Get an HIV test at the right time instead and talk to a doctor.</p>
+<p><b>Do I still need HIV tests after PEP?</b> Yes. Follow-up HIV tests are usually done around 6 weeks and 3 months after the exposure, as your doctor advises.</p>
+<p><b>When does daily PrEP start to protect?</b> For receptive anal sex, after about 7 days of daily pills. For vaginal sex and injection drug use, after about 21 days (CDC).</p>
+<p><b>Does PrEP or PEP protect against other STIs?</b> No. Condoms and regular STI testing are still needed.</p>
+</section>
+
+<section class="card">
+<h2>Medical review and sources</h2>
+<p>Reviewed by Dr. Kashif Nabi, DHA-licensed physician (licence 00230363-003) at <a href="https://stdtest.clinic/">STD TEST Clinic Dubai</a>. Last reviewed 21 December 2026.</p>
+<ul><li><a href="https://www.cdc.gov/hiv/hcp/prep-and-pep/">CDC: PrEP and PEP for clinicians</a></li><li><a href="https://www.who.int/news-room/fact-sheets/detail/hiv-aids">WHO: HIV and AIDS fact sheet</a></li></ul>
+</section>
+</main>
+<footer>General health information, not a diagnosis. In an emergency in the UAE call 998. Code MIT, content CC BY 4.0. Source on <a href="https://github.com/W3torch1/pep-prep-tools-dubai">GitHub</a>.</footer>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=d=>d.toLocaleString(undefined,{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+function pep(){
+ const v=$('ex').value,o=$('pepout'); if(!v){o.innerHTML='';return}
+ const ex=new Date(v),dl=new Date(ex.getTime()+72*3600e3),now=new Date();
+ const used=(now-ex)/3600e3,left=72-used;
+ if(used<0){o.innerHTML='<p class="warn">That time is in the future. Check the date.</p>';return}
+ let cls,msg;
+ if(left<=0){cls='late';msg='More than 72 hours have passed. PEP is no longer recommended. Talk to a doctor about HIV testing and next steps.'}
+ else if(used<=24){cls='ok';msg='You are inside the best window. Contact a doctor now: every hour counts.'}
+ else{cls='warn';msg='PEP can still be started, but time is running out. Contact a doctor right away.'}
+ const pct=Math.max(0,Math.min(100,left/72*100));
+ o.innerHTML='<p class="big '+cls+'">'+(left>0?Math.floor(left)+' h '+Math.round((left%1)*60)+' min left':'Window closed')+'</p><div class="bar"><i style="width:'+pct+'%"></i></div><p class="'+cls+'"><b>'+msg+'</b></p><p>72-hour deadline: <b>'+fmt(dl)+'</b></p>';
+}
+$('ex').addEventListener('input',pep);setInterval(pep,60000);
+const pad=n=>String(n).padStart(2,'0');
+const icsDate=(d,t)=>d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+(t?'T'+t.replace(':','')+'00':'');
+$('ics').addEventListener('click',()=>{
+ const s=$('ps').value,t=$('pt').value||'21:00',o=$('prepout'); if(!s){o.innerHTML='<p class="warn">Pick a start date first.</p>';return}
+ const st=new Date(s+'T00:00:00'),stamp=icsDate(new Date(),'00:00')+'Z',L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//pep-prep-tools-dubai//EN','CALSCALE:GREGORIAN'];
+ const ev=(uid,date,time,sum,desc,rr)=>{L.push('BEGIN:VEVENT','UID:'+uid+'@pep-prep-tools','DTSTAMP:'+stamp,(time?'DTSTART:':'DTSTART;VALUE=DATE:')+icsDate(date,time),'SUMMARY:'+sum,'DESCRIPTION:'+desc);if(rr)L.push(rr);L.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+sum,'TRIGGER:PT0M','END:VALARM','END:VEVENT')};
+ ev('pill-'+s,st,t,'Take PrEP pill','Daily PrEP reminder.','RRULE:FREQ=DAILY;COUNT=365');
+ const out=[];for(let i=1;i<=4;i++){const d=new Date(st);d.setMonth(d.getMonth()+3*i);out.push(d.toLocaleDateString());ev('test'+i+'-'+s,d,null,'PrEP follow-up: HIV and STI tests','PrEP needs an HIV test about every 3 months. Book: https://stdtest.clinic/prep-dubai/')}
+ L.push('END:VCALENDAR');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([L.join('\r\n')],{type:'text/calendar'}));a.download='prep-reminders.ics';a.click();
+ o.innerHTML='<p class="ok"><b>Calendar file created.</b> Follow-up tests: '+out.join(', ')+'.</p>';
+});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

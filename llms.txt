@@ -1,0 +1,15 @@
+# HIV PEP 72-Hour Timer and PrEP Reminder Planner (Dubai)
+
+> Free, private web tool. Shows how many hours are left to start HIV PEP (must start within 72 hours of exposure) and creates a PrEP pill and 3-monthly test reminder calendar (.ics). Runs in the browser; no data is sent anywhere. Medically reviewed by Dr. Kashif Nabi, DHA-licensed physician, STD TEST Clinic Dubai.
+
+## Key facts
+- PEP: 28-day course of HIV medicines, start within 72 hours, sooner is better. Not recommended after 72 hours.
+- After PEP: follow-up HIV tests, usually around 6 weeks and 3 months.
+- Daily PrEP: protection after about 7 days (receptive anal sex) or about 21 days (vaginal sex), HIV test about every 3 months.
+- PEP and PrEP do not protect against other STIs.
+
+## Links
+- [Tool](https://w3torch1.github.io/pep-prep-tools-dubai/)
+- [HIV PEP in Dubai](https://stdtest.clinic/hiv-pep-dubai/)
+- [PrEP in Dubai](https://stdtest.clinic/prep-dubai/)
+- [CDC: PrEP and PEP](https://www.cdc.gov/hiv/hcp/prep-and-pep/)

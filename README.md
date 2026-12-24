@@ -22,3 +22,10 @@ General health information, not a diagnosis. In a UAE emergency call 998.
 
 ## License
 Code MIT. Content CC BY 4.0.
+
+---
+
+## About STD TEST Clinic Dubai
+
+Made by **STD TEST Clinic Dubai**, a DHA-licensed clinic (facility licence 1144581).
+Office 304, Diamond Business Center 2 (DBC2), Umm Suqeim Road, Al Barsha South 3, Dubai, UAE · +971 50 258 6373 · https://stdtest.clinic/
